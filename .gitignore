@@ -1,0 +1,8 @@
+.env
+polymarket_positions.json
+polymarket_trade_log.json
+polymarket_config.json
+digest_queue.json
+__pycache__/
+*.pyc
+*.log

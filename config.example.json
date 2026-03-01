@@ -1,0 +1,19 @@
+{
+  "copy_enabled": true,
+  "arb_enabled": false,
+  "copy_amount_usdc": 5.0,
+  "max_positions": 20,
+  "copy_poll_secs": 300,
+  "arb_poll_secs": 30,
+  "monitor_poll_secs": 60,
+  "summary_interval_secs": 14400,
+  "tp_pct": 0.30,
+  "sl_pct": 0.25,
+  "min_arb_spread": 0.02,
+  "arb_cooldown_secs": 600,
+  "tracked_traders": [
+    "0xADDRESS_OF_TRADER_1",
+    "0xADDRESS_OF_TRADER_2"
+  ],
+  "blacklisted_markets": []
+}
